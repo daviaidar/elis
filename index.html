@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elis Rações</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+ <header>
+  <div class="logo">
+    <img src="logo.png" alt="Elis Rações">
+  </div>
+  <nav id="navMenu">
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#cachorros">Cachorros</a></li>
+      <li><a href="#gatos">Gatos</a></li>
+      <li><a href="#aves">Aves</a></li>
+      <li><a href="#promocoes">Promoções</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+  <div class="menu-toggle" id="menuToggle">
+    ☰
+  </div>
+</header>
+
+  <!-- Carrossel de Banners -->
+  <section class="banner-carousel">
+    <div class="carousel-container" id="bannerCarousel">
+      <div class="carousel-slide"><img src="banner1.png" alt="Banner 1"></div>
+      <div class="carousel-slide"><img src="banner2.jpg" alt="Banner 2"></div>
+      <div class="carousel-slide"><img src="banner3.png" alt="Banner 3"></div>
+    </div>
+    <button class="carousel-btn prev" id="prevBanner">❮</button>
+    <button class="carousel-btn next" id="nextBanner">❯</button>
+  </section>
+
+  <!-- Produtos Recomendados -->
+  <section class="produtos">
+    <h2>Produtos Recomendados</h2>
+    <div class="carousel-wrapper">
+      <button class="carousel-btn prev" id="prevProdutos">❮</button>
+      <div class="produtos-container" id="produtosCarousel">
+        <div class="produto"><img src="racao1.jpg"><p>Ração Premium Cachorro</p><span>R$ 89,90</span></div>
+        <div class="produto"><img src="racao2.jpg"><p>Ração Premium Gato</p><span>R$ 79,90</span></div>
+        <div class="produto"><img src="racao3.jpg"><p>Ração para Pássaros</p><span>R$ 29,90</span></div>
+        <div class="produto"><img src="brinq1.jpg"><p>Brinquedo Mordedor</p><span>R$ 19,90</span></div>
+        <div class="produto"><img src="coleira1.jpg"><p>Coleira Ajustável</p><span>R$ 25,90</span></div>
+      </div>
+      <button class="carousel-btn next" id="nextProdutos">❯</button>
+    </div>
+  </section>
+  <!-- Categorias -->
+  <section class="categorias">
+    <h2>Compre por Categoria</h2>
+    <div class="categorias-container">
+      <div class="categoria">
+        <img src="cachrro.jpg" alt="Cachorros">
+        <p>Cachorros</p>
+      </div>
+      <div class="categoria">
+        <img src="gato.jpg" alt="Gatos">
+        <p>Gatos</p>
+      </div>
+      <div class="categoria">
+        <img src="ave.jpg" alt="Aves">
+        <p>Aves</p>
+      </div>
+      <div class="categoria">
+        <img src="peixe.jpg" alt="Peixes">
+        <p>Peixes</p>
+      </div>
+      <div class="categoria">
+        <img src="brinqu.jpg" alt="Brinquedos">
+        <p>Brinquedos</p>
+      </div>
+      <div class="categoria">
+        <img src="higie.jpg" alt="Higiene">
+        <p>Higiene</p>
+      </div>
+      <div class="categoria">
+        <img src="acess.jpg" alt="Acessórios">
+        <p>Acessórios</p>
+      </div>
+      <div class="categoria">
+        <img src="bisco.jpg" alt="Petiscos">
+        <p>Petiscos</p>
+      </div>
+    </div>
+  </section>
+ <!-- Section Promoções -->
+  <section id="promocoes" class="secao destaque">
+    <h2>Promoções Especiais</h2>
+    <p>Confira os melhores descontos da semana em higiene e acessórios para o seu pet!</p>
+  </section>
+
+  <!-- Section Cachorros -->
+  <section id="cachorros" class="secao">
+    <h2>Produtos para Cachorros</h2>
+    <p>Aqui você encontra rações, brinquedos, acessórios e tudo que seu cachorro precisa.</p>
+  </section>
+
+  <!-- Section Gatos -->
+  <section id="gatos" class="secao">
+    <h2>Produtos para Gatos</h2>
+    <p>Aqui você encontra rações, arranhadores, brinquedos e cuidados especiais para o seu gato.</p>
+  </section>
+
+  <!-- Section Aves -->
+  <section id="aves" class="secao">
+    <h2>Produtos para Aves</h2>
+    <p>Rações, gaiolas, acessórios e vitaminas para manter suas aves felizes e saudáveis.</p>
+  </section>
+
+ 
+  <!-- Marcas -->
+  <section class="marcas">
+    <h2>Marcas Parceiras</h2>
+    <div class="carousel-wrapper">
+      <button class="carousel-btn prev" id="prevMarcas">❮</button>
+      <div class="marcas-container" id="marcasCarousel">
+        <div class="marca"><img src="pedigree.jpg"></div>
+        <div class="marca"><img src="purina.png"></div>
+        <div class="marca"><img src="special.png"></div>
+        <div class="marca"><img src="premier.png"></div>
+        <div class="marca"><img src="magnus.png"></div>
+      </div>
+      <button class="carousel-btn next" id="nextMarcas">❯</button>
+    </div>
+  </section>
+  <!-- contato -->
+ <section id="contato" class="secao">
+    <h2>Fale Conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="text" placeholder="Seu WhatsApp" required>
+      <textarea placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Elis Rações - Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
